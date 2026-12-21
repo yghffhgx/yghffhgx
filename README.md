@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/planet-dark.png" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/planet-light.png" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/planet-dark.gif" />
-  <img src="assets/planet-light.gif" alt="A slowly rotating ringed planet with a small orange moon, drawn in fine dither dots" width="100%" />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/blackhole-dark.png" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/blackhole-light.png" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/blackhole-dark.gif" />
+  <img src="assets/blackhole-light.gif" alt="A black hole with a glowing orange disk slowly turning around it, drawn in fine dither dots" width="100%" />
 </picture>
 
 I build desktop tools for myself, mostly for fun, and share the ones that might be useful to others. They run on your own machine instead of in someone's cloud. Most of the code is written with AI agents.
